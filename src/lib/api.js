@@ -1,7 +1,7 @@
 // lib/api.js
 // All API calls to your Express backend — uses native fetch only
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL;
+const BASE_URL = `${process.env.NEXT_PUBLIC_API_URL}/api`;
 
 // ─── helper ──────────────────────────────────────────────────────────────────
 async function request(path, options = {}) {
